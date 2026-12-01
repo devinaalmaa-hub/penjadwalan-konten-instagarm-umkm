@@ -1,0 +1,6 @@
+{
+  "name": "UMKM Content Planner",
+  "description": "Aplikasi penjadwalan dan evaluasi konten Instagram untuk membantu pelaku UMKM merencanakan, menentukan waktu optimal, dan memantau performa konten promosi produk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
